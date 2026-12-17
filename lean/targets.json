@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011040-C6AA-MaximumSpatialIsoscelesSetHasEightPoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "856a9226b8145c676a4e2b09ce2fd0e18175bf99f0463ff708898cd9ee830550",
+      "source": {
+        "revision": "7baabd83c12ae9461847f519059a2f2ccf108823",
+        "path": "README.md",
+        "sha256": "32f46146b332bfa0d5f6132a4de6989e8f0f5277a74ab6e343e6681c1fb9f269",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "E735, printed p. 227, final sentence of the reprinted problem: the first forbidden cardinality in three-space. Printed p. 229 supplies the eight-point witness. Ionin's later proof gives the sharp bound in Section 5, printed p. 21.",
+        "prior_credit": "Paul Erdős posed E735. L. M. Kelly constructed eight points in 1947. H. T. Croft excluded nine points in 1962, as documented by Y. J. Ionin, who also gave a proof of the three-dimensional result."
+      },
+      "reading": {
+        "en": {
+          "statement": "The largest cardinality of an isosceles set in $\\mathbb{R}^3$ is $8$. There exists such a set of $8$ points, and every set with at least $9$ points has a triple with three distinct pairwise distances.",
+          "title": "The maximum three-dimensional isosceles set has eight points",
+          "value": "The target combines an eight-point witness with the universal upper bound. It resolves the original spatial threshold question, whose answer is nine."
+        },
+        "zh": {
+          "statement": "$\\mathbb{R}^3$ 中等腰点集的最大基数为 $8$。存在由 $8$ 个点组成的等腰点集，且任意至少含 $9$ 个点的集合都含有三个两两距离各不相同的点。",
+          "title": "三维等腰点集的最大基数为八",
+          "value": "目标同时刻画八点构造与普遍上界，由此确定原三维子问的最小排除点数为九。"
+        }
+      }
+    }
+  }
 }
